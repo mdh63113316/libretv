@@ -38,19 +38,10 @@ const API_SITES = {
         api: 'https://tyyszy.com/api.php/provide/vod',
         name: '天涯资源',
     },
-     xiaomaomi: {
-         api: 'https://zy.xiaomaomi.cc/api.php/provide/vod',
-         name: '小猫咪资源',
-     },
     ffzy: {
         api: 'http://ffzy5.tv/api.php/provide/vod',
         name: '非凡影视',
         detail: 'http://ffzy5.tv', 
-    },
-    heimuer: {
-        api: 'https://json.heimuer.xyz/api.php/provide/vod',
-        name: '黑木耳',
-        detail: 'https://heimuer.tv', 
     },
     zy360: {
         api: 'https://360zy.com/api.php/provide/vod',
@@ -60,26 +51,10 @@ const API_SITES = {
         api: 'https://www.iqiyizyapi.com/api.php/provide/vod',
         name: 'iqiyi资源',
     },
-    wolong: {
-        api: 'https://wolongzyw.com/api.php/provide/vod',
-        name: '卧龙资源',
-    }, 
-    hwba: {
-        api: 'https://cjhwba.com/api.php/provide/vod',
-        name: '华为吧资源',
-    },
     jisu: {
         api: 'https://jszyapi.com/api.php/provide/vod',
         name: '极速资源',
         detail: 'https://jszyapi.com', 
-    },
-    dbzy: {
-        api: 'https://dbzy.com/api.php/provide/vod',
-        name: '豆瓣资源',
-    },
-    mozhua: {
-        api: 'https://mozhuazy.com/api.php/provide/vod',
-        name: '魔爪资源',
     },
     mdzy: {
         api: 'https://www.mdzyapi.com/api.php/provide/vod',
@@ -101,18 +76,17 @@ const API_SITES = {
         api: 'https://api.wujinapi.me/api.php/provide/vod',
         name: '无尽资源'
     },
-    wwzy: {
-        api: 'https://wwzy.tv/api.php/provide/vod',
-        name: '旺旺短剧'
-    },
     ikun: {
         api: 'https://ikunzyapi.com/api.php/provide/vod',
         name: 'iKun资源'
     },
-    testSource: {
-        api: 'https://www.example.com/api.php/provide/vod',
-        name: '空内容测试源',
-        adult: true
+    subo: {
+        api: 'https://subocaiji.com/api.php/provide/vod',
+        name: '速播资源'
+    },
+    ukzy: {
+        api: 'https://api.ukuapi88.com/api.php/provide/vod',
+        name: 'U酷资源'
     },
     // 下面是一些成人内容的API源，默认隐藏，使用本项目浏览黄色内容违背项目初衷
     // 互联网上传播的色情内容将人彻底客体化、工具化，是性别解放和人类平等道路上的巨大障碍。
@@ -122,61 +96,89 @@ const API_SITES = {
     // 这些影片和背后的产业已经使数百万男女“下海”，出卖自己的身体，甚至以此为生计。
     // 而作为观众无辜吗？毫无疑问，他们促成了黄色产业链的再生产。
     // 我们提供此警告，是希望您能认清这些内容的本质——它们是压迫和奴役的工具，而非娱乐。
+    jp98: {
+        //api: 'https://jp98.vip/',
+        api:'https://jp98.vip/api.php/provide/vod/?ac=list',
+        name: '98资源',
+        adult: true
+    },
     ckzy: {
-        api: 'https://www.ckzy1.com',
+        //api: 'https://www.ckzy1.com',
+        api:'https://ckzy.me/api.php/provide/vod/?ac=list',
         name: 'CK资源',
         adult: true
     },
     jkun: {
-        api: 'https://jkunzyapi.com',
+        //api: 'https://jkunzyapi.com',
+        api:'https://jkunzyapi.com/api.php/provide/vod',
         name: 'jkun资源',
         adult: true
     },
-    bwzy: {
-        api: 'https://api.bwzym3u8.com',
-        name: '百万资源',
-        adult: true
-    },
     souav: {
-        api: 'https://api.souavzy.vip',
+        //api: 'https://api.souavzy.vip',
+        api:'https://api.souavzy.vip/api.php/provide/vod/?ac=list',
         name: 'souav资源',
         adult: true
     },
     r155: {
-        api: 'https://155api.com',
+        //api: 'https://155api.com',
+        api:'https://155api.com/api.php/provide/vod/at/json/',
         name: '155资源',
         adult: true
     },
-    lsb: {
-        api: 'https://apilsbzy1.com',
-        name: 'lsb资源',
-        adult: true
-    },
     huangcang: {
-        api: 'https://hsckzy.vip',
+        //api: 'https://hsckzy.vip',
+        api:'https://hsckzy888.com/api.php/provide/vod/at/json/',
         name: '黄色仓库',
         adult: true,
         detail: 'https://hsckzy.vip'
     },
     yutu: {
-        api: 'https://yutuzy10.com',
+        //api: 'https://yutuzy10.com',
+        api:'https://apiyutu.com/api.php/provide/vod/?ac=list',
         name: '玉兔资源',
         adult: true
     },
-
+    // lsb: {
+    //     api: 'https://apilsbzy1.com',
+    //     name: 'lsb资源',
+    //     adult: true
+    // },
+    // bwzy: {
+    //     api: 'https://api.bwzym3u8.com',
+    //     name: '百万资源',
+    //     adult: true
+    // },
     // 下面是资源失效率高的API源，不建议使用
-    subo: {
-        api: 'https://subocaiji.com/api.php/provide/vod',
-        name: '速播资源'
-    },
-    fczy: {
-        api: 'https://api.fczy888.me/api.php/provide/vod',
-        name: '蜂巢资源'
-    },
-    ukzy: {
-        api: 'https://api.ukuapi88.com/api.php/provide/vod',
-        name: 'U酷资源'
-    },
+    // fczy: {
+    //     api: 'https://api.fczy888.me/api.php/provide/vod',
+    //     name: '蜂巢资源'
+    // },
+     // xiaomaomi: {
+     //     api: 'https://zy.xiaomaomi.cc/api.php/provide/vod',
+     //     name: '小猫咪资源',
+     // },
+    // dbzy: {
+    //     api: 'https://dbzy.com/api.php/provide/vod',
+    //     name: '豆瓣资源',
+    // },
+    // mozhua: {
+    //     api: 'https://mozhuazy.com/api.php/provide/vod',
+    //     name: '魔爪资源',
+    // },
+    // wolong: {
+    //     api: 'https://wolongzyw.com/api.php/provide/vod',
+    //     name: '卧龙资源',
+    // }, 
+    // hwba: {
+    //     api: 'https://cjhwba.com/api.php/provide/vod',
+    //     name: '华为吧资源',
+    // },
+    // heimuer: {
+    //     api: 'https://json.heimuer.xyz/api.php/provide/vod',
+    //     name: '黑木耳',
+    //     detail: 'https://heimuer.tv', 
+    // },
 };
 
 // 添加聚合搜索的配置选项
